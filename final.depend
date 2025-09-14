@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1735434280 source:c:\users\user\desktop\final\header.c
+	"header.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
+1735435640 c:\users\user\desktop\final\header.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
+1735434769 source:c:\users\user\desktop\final\main.c
+	"header.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+
